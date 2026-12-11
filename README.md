@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0053-maximum-subarray) |
 | [0228-summary-ranges](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0228-summary-ranges) |
 | [0283-move-zeroes](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0283-move-zeroes) |
@@ -60,6 +61,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0888-fair-candy-swap](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/0888-fair-candy-swap) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/parjanya-mukherjee/PMIS-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
